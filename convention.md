@@ -22,8 +22,8 @@ This document outlines the naming conventions I use for my daily programming wor
 
 ### Functions
 
-- **PascalCase**: Functions
-- **camalCase**: Inbuild function (only when needed) 
+- **PascalCase**: User-defined Functions
+- **camalCase**: Inbuild function (and can be user defined only when needed) 
 
 ### Classes / Types
 
