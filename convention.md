@@ -22,7 +22,8 @@ This document outlines the naming conventions I use for my daily programming wor
 
 ### Functions
 
-- **PascalCase**: User-defined Functions
+- **PascalCase**: User-defined functions.
+- **SCREAMING_SNAKE_CASE**: User-defined function used as const variable
 - **camalCase**: Inbuild function (and can be user defined only when needed) 
 
 ### Classes / Types
