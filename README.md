@@ -62,6 +62,40 @@
             </p>
         </th>
     </tr>
+    <!-- BixSync -->
+    <tr>
+        <th align="left">
+            <h3>
+                ⚡
+                <a href="https://github.com/BIGBEASTISHANK/BixSync">
+                    BixSync
+                </a>
+            </h3>
+            <p>
+                A lightweight file synchronization system designed for
+                <strong>fast transfers over a local IPv4 network</strong>.
+            </p>
+            <p>
+                BixSync focuses on speed and collaboration rather than the
+                advanced security features of ORGVault. Each connected
+                client can have its own synchronized folder, and changes
+                made by one client are immediately reflected across the
+                other connected clients.
+            </p>
+            <p>
+                The idea is to make sharing and working on files across
+                multiple machines on the same network simple and fast.
+            </p>
+            <p>
+                <strong>Focus:</strong>
+                <code>IPv4</code>
+                <code>LAN</code>
+                <code>File Sync</code>
+                <code>Real-Time Sync</code>
+                <code>Collaboration</code>
+            </p>
+        </th>
+    </tr>
     <!-- BIGBEASTISHANK.COM -->
     <tr>
         <th align="left">
@@ -95,37 +129,41 @@
             </p>
         </th>
     </tr>
-    <!-- BixSync -->
+    <!-- RdBrot -->
     <tr>
         <th align="left">
             <h3>
-                ⚡
-                <a href="https://github.com/BIGBEASTISHANK/BixSync">
-                    BixSync
+                🤖
+                <a href="https://github.com/BIGBEASTISHANK/RdBrot">
+                    RdBrot
                 </a>
             </h3>
             <p>
-                A lightweight file synchronization system designed for
-                <strong>fast transfers over a local IPv4 network</strong>.
+                A feature-rich, general-purpose Discord bot built entirely
+                in <strong>Rust</strong>, designed with modular command
+                architecture and extensibility in mind.
             </p>
             <p>
-                BixSync focuses on speed and collaboration rather than the
-                advanced security features of ORGVault. Each connected
-                client can have its own synchronized folder, and changes
-                made by one client are immediately reflected across the
-                other connected clients.
+                RdBrot features a comprehensive collection of slash commands
+                covering server moderation, utilities, entertainment, and
+                music playback. It includes an automatic help system,
+                consistently themed embeds, and color-coded terminal logging.
             </p>
             <p>
-                The idea is to make sharing and working on files across
-                multiple machines on the same network simple and fast.
+                Built using Serenity and Tokio, RdBrot supports modular
+                command registration, flexible CLI and environment-based
+                configuration, and integration with Minecraft server hosting
+                environments through its executable plugin setup.
             </p>
             <p>
                 <strong>Focus:</strong>
-                <code>IPv4</code>
-                <code>LAN</code>
-                <code>File Sync</code>
-                <code>Real-Time Sync</code>
-                <code>Collaboration</code>
+                <code>Rust</code>
+                <code>Discord API</code>
+                <code>Slash Commands</code>
+                <code>Async Programming</code>
+                <code>Modular Architecture</code>
+                <code>Music & Voice</code>
+                <code>Server Moderation</code>
             </p>
         </th>
     </tr>
