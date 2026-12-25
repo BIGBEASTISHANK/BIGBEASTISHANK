@@ -5,8 +5,8 @@ This document outlines the naming conventions I use for my daily programming wor
 ## Github commit keywords
 
 - **[FEAT]**: New feature
-- **[FIX]**: Minor fix
-- **[PATCH]**: Major fix
+- **[FIX]**: Minor fix (spelling mistakes, etc)
+- **[PATCH]**: Major fix (bugs, etc)
 - **[UPDATE]**: Update existing functionality 
 - **[REFACTOR]**: Code improvement (no behavior change)
 - **[DOCS]**: Documentation updates
